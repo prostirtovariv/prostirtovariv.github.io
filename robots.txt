@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cart/
+Disallow: /favorites/
+Sitemap: https://prostir-tovariv.com.ua/sitemap.xml
